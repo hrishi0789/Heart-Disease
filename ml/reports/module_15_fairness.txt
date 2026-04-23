@@ -1,0 +1,45 @@
+=== MODULE 15: ETHICAL AI & BIAS ANALYSIS ===
+
+=== DISAGGREGATED METRICS TABLE ===
+   group_type                          group  count  accuracy  precision   recall       f1      fpr      fnr  high_risk_fairness_concern
+          Sex                         Female 167805  0.127046   0.065022 0.899858 0.121281 0.928403 0.100142                       False
+          Sex                           Male 151990  0.162609   0.105688 0.922858 0.189656 0.927708 0.077142                       False
+  AgeCategory                          18-24  21064  0.006836   0.006176 1.000000 0.012276 0.999331 0.000000                       False
+  AgeCategory                          25-29  16955  0.009024   0.007854 1.000000 0.015585 0.998811 0.000000                       False
+  AgeCategory                          30-34  18753  0.013651   0.012071 1.000000 0.023854 0.998381 0.000000                       False
+  AgeCategory                          35-39  20550  0.017129   0.014396 0.996622 0.028382 0.997186 0.003378                       False
+  AgeCategory                          40-44  21006  0.027564   0.023011 0.989712 0.044976 0.995224 0.010288                       False
+  AgeCategory                          45-49  21791  0.052636   0.033477 0.959677 0.064697 0.979427 0.040323                       False
+  AgeCategory                          50-54  25382  0.092979   0.054441 0.955893 0.103016 0.956748 0.044107                       False
+  AgeCategory                          55-59  29757  0.139631   0.074700 0.933243 0.138328 0.923789 0.066757                       False
+  AgeCategory                          60-64  33686  0.195066   0.100739 0.902014 0.181236 0.882407 0.097986                       False
+  AgeCategory                          65-69  34151  0.212029   0.124197 0.919044 0.218823 0.884459 0.080956                       False
+  AgeCategory                          70-74  31065  0.253984   0.162094 0.906953 0.275034 0.866733 0.093047                       False
+  AgeCategory                          75-79  21482  0.298296   0.198622 0.897259 0.325246 0.840819 0.102741                       False
+  AgeCategory                    80 or older  24153  0.363433   0.247070 0.889705 0.386742 0.789885 0.110295                       False
+         Race American Indian/Alaskan Native   5202  0.171280   0.099298 0.861624 0.178074 0.909013 0.138376                       False
+         Race                          Asian   8068  0.057883   0.032147 0.947368 0.062184 0.972443 0.052632                       False
+         Race                          Black  22939  0.152666   0.073712 0.885483 0.136095 0.907072 0.114517                       False
+         Race                       Hispanic  27446  0.106792   0.050814 0.904366 0.096221 0.937469 0.095634                       False
+         Race                          Other  10928  0.133602   0.078818 0.906321 0.145024 0.934575 0.093679                       False
+         Race                          White 245212  0.150005   0.090862 0.917270 0.165346 0.927536 0.082730                       False
+      uci_sex                              0    190  0.952632   0.967033 0.936170 0.951351 0.031250 0.063830                       False
+      uci_sex                              1    412  0.885922   0.903743 0.853535 0.877922 0.084112 0.146465                       False
+uci_age_group                          40-55    259  0.926641   0.949580 0.896825 0.922449 0.045113 0.103175                       False
+uci_age_group                          55-65    234  0.854701   0.859813 0.828829 0.844037 0.121951 0.171171                       False
+uci_age_group                            65+     81  0.975309   1.000000 0.948718 0.973684 0.000000 0.051282                       False
+uci_age_group                            <40     28  0.964286   1.000000 0.937500 0.967742 0.000000 0.062500                       False
+
+=== AGGREGATED FAIRNESS GAPS ===
+Demographic Parity Difference: 0.283186
+Equalized Odds Difference: 1.000000
+Secondary UCI recall gap (age groups): 0.119889
+Secondary UCI accuracy gap (age groups): 0.120608
+
+=== IDENTIFIED FAIRNESS CONCERNS (recall < 0.70) ===
+No high-risk fairness concern groups found under current threshold.
+
+=== RECOMMENDATIONS FOR BIAS MITIGATION ===
+1. Reweight training instances for underperforming groups with low recall.
+2. Apply post-processing threshold optimization per demographic subgroup with clinical validation.
+3. Collect additional representative samples for low-recall groups and re-train with fairness constraints.

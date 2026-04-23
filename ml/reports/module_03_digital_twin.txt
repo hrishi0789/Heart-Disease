@@ -1,0 +1,180 @@
+=== MODULE 03: DIGITAL TWIN SYSTEM ===
+
+=== SCHEMA DOCUMENTATION ===
+{
+  "$defs": {
+    "RiskSnapshot": {
+      "properties": {
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "risk_score": {
+          "title": "Risk Score",
+          "type": "number"
+        },
+        "risk_label": {
+          "title": "Risk Label",
+          "type": "string"
+        },
+        "top_shap_features": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Top Shap Features",
+          "type": "array"
+        }
+      },
+      "required": [
+        "risk_score",
+        "risk_label"
+      ],
+      "title": "RiskSnapshot",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "patient_id": {
+      "format": "uuid",
+      "title": "Patient Id",
+      "type": "string"
+    },
+    "age": {
+      "title": "Age",
+      "type": "number"
+    },
+    "sex": {
+      "title": "Sex",
+      "type": "integer"
+    },
+    "cp": {
+      "title": "Cp",
+      "type": "integer"
+    },
+    "trestbps": {
+      "title": "Trestbps",
+      "type": "number"
+    },
+    "chol": {
+      "title": "Chol",
+      "type": "number"
+    },
+    "fbs": {
+      "title": "Fbs",
+      "type": "integer"
+    },
+    "restecg": {
+      "title": "Restecg",
+      "type": "integer"
+    },
+    "thalach": {
+      "title": "Thalach",
+      "type": "number"
+    },
+    "exang": {
+      "title": "Exang",
+      "type": "integer"
+    },
+    "oldpeak": {
+      "title": "Oldpeak",
+      "type": "number"
+    },
+    "slope": {
+      "title": "Slope",
+      "type": "integer"
+    },
+    "ca": {
+      "title": "Ca",
+      "type": "integer"
+    },
+    "thal": {
+      "title": "Thal",
+      "type": "integer"
+    },
+    "height_cm": {
+      "default": 170.0,
+      "title": "Height Cm",
+      "type": "number"
+    },
+    "weight_kg": {
+      "default": 70.0,
+      "title": "Weight Kg",
+      "type": "number"
+    },
+    "bmi": {
+      "default": 24.0,
+      "title": "Bmi",
+      "type": "number"
+    },
+    "smoking": {
+      "default": 0,
+      "title": "Smoking",
+      "type": "integer"
+    },
+    "alcohol_intake": {
+      "default": 0,
+      "title": "Alcohol Intake",
+      "type": "integer"
+    },
+    "physical_activity": {
+      "default": 1,
+      "title": "Physical Activity",
+      "type": "integer"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "format": "date-time",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "risk_history": {
+      "items": {
+        "$ref": "#/$defs/RiskSnapshot"
+      },
+      "title": "Risk History",
+      "type": "array"
+    }
+  },
+  "required": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "title": "PatientTwin",
+  "type": "object"
+}
+
+=== DEMO OUTPUT (3 TWINS) ===
+
+Twin ID: f27b8a4c-6b32-460b-84a4-66326e954cbe
+Trend: {'direction': 'stable', 'delta': -0.0020613216814805435}
+- 2026-04-19T14:40:24.166341+00:00 | risk=0.8882 | label=high | top=['thalach', 'chol', 'slope', 'thal', 'restecg']
+- 2026-04-19T14:40:24.181892+00:00 | risk=0.8864 | label=high | top=['thalach', 'chol', 'slope', 'thal', 'restecg']
+- 2026-04-19T14:40:24.220025+00:00 | risk=0.8861 | label=high | top=['thalach', 'chol', 'slope', 'thal', 'restecg']
+
+Twin ID: 4b5d352c-e909-4125-87bb-542d08d375ae
+Trend: {'direction': 'stable', 'delta': 0.005469894572650069}
+- 2026-04-19T14:40:24.251134+00:00 | risk=0.3471 | label=medium | top=['chol', 'thalach', 'thal', 'slope', 'cp']
+- 2026-04-19T14:40:24.273227+00:00 | risk=0.3365 | label=medium | top=['chol', 'thalach', 'thal', 'slope', 'cp']
+- 2026-04-19T14:40:24.295869+00:00 | risk=0.3525 | label=medium | top=['chol', 'thalach', 'thal', 'slope', 'cp']
+
+Twin ID: b69f2442-0852-4333-8fea-06d93e6b45a3
+Trend: {'direction': 'stable', 'delta': -0.001160310078040322}
+- 2026-04-19T14:40:24.322948+00:00 | risk=0.1360 | label=low | top=['chol', 'thalach', 'thal', 'cp', 'ca']
+- 2026-04-19T14:40:24.375224+00:00 | risk=0.1360 | label=low | top=['chol', 'thalach', 'thal', 'cp', 'ca']
+- 2026-04-19T14:40:24.438932+00:00 | risk=0.1348 | label=low | top=['chol', 'thalach', 'thal', 'cp', 'ca']

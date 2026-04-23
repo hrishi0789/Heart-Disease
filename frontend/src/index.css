@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+
+  --bg-primary: #f3f7ff;
+  --bg-secondary: #e8f0ff;
+  --bg-card: rgba(255, 255, 255, 0.82);
+  --bg-elevated: rgba(255, 255, 255, 0.94);
+
+  --text-primary: #0b1324;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --border: rgba(15, 23, 42, 0.14);
+  --border-subtle: rgba(15, 23, 42, 0.08);
+
+  --accent-primary: #0f62fe;
+  --accent-primary-hover: #0b4fd6;
+  --accent-secondary: #f97316;
+  --accent-success: #16a34a;
+  --accent-warning: #d97706;
+  --accent-danger: #dc2626;
+  --accent-teal: #0d9488;
+  --accent-rose: #e11d48;
+
+  --shadow-sm: 0 3px 10px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
+  --shadow-glow-blue: 0 0 0 1px rgba(59, 130, 246, 0.12), 0 10px 26px rgba(59, 130, 246, 0.24);
+  --shadow-glow-purple: 0 0 0 1px rgba(244, 114, 182, 0.14), 0 12px 30px rgba(244, 114, 182, 0.25);
+
+  --surface-gradient: radial-gradient(circle at 20% 20%, rgba(14, 165, 233, 0.2), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(249, 115, 22, 0.18), transparent 40%),
+    radial-gradient(circle at 30% 80%, rgba(14, 116, 144, 0.16), transparent 40%),
+    linear-gradient(160deg, #eff6ff, #f8fafc 40%, #eef2ff);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-primary: #020617;
+  --bg-secondary: #0b1225;
+  --bg-card: rgba(12, 23, 48, 0.78);
+  --bg-elevated: rgba(13, 26, 56, 0.92);
+
+  --text-primary: #e2e8f0;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --border: rgba(148, 163, 184, 0.24);
+  --border-subtle: rgba(148, 163, 184, 0.12);
+
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #0ea5e9;
+  --accent-secondary: #fb7185;
+  --accent-success: #22c55e;
+  --accent-warning: #f59e0b;
+  --accent-danger: #ef4444;
+  --accent-teal: #14b8a6;
+  --accent-rose: #f43f5e;
+
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.42);
+  --shadow-glow-blue: 0 0 0 1px rgba(56, 189, 248, 0.2), 0 12px 32px rgba(56, 189, 248, 0.24);
+  --shadow-glow-purple: 0 0 0 1px rgba(244, 114, 182, 0.2), 0 14px 34px rgba(244, 114, 182, 0.26);
+
+  --surface-gradient: radial-gradient(circle at 20% 20%, rgba(37, 99, 235, 0.2), transparent 42%),
+    radial-gradient(circle at 80% 0%, rgba(244, 63, 94, 0.18), transparent 38%),
+    radial-gradient(circle at 30% 80%, rgba(20, 184, 166, 0.16), transparent 42%),
+    linear-gradient(160deg, #030712, #020617 36%, #0b1120);
+}
+
+* {
+  @apply border-border-subtle;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: var(--surface-gradient);
+  background-size: 180% 180%;
+  animation: mesh 18s ease infinite;
+  color: var(--text-primary);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: color 240ms ease, background 240ms ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Cal Sans", Inter, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.glass {
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+}
+
+.fancy-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-primary) transparent;
+}
+
+.fancy-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.fancy-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.fancy-scrollbar::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--accent-primary) 65%, transparent);
+  border-radius: 9999px;
+}
+
+.text-gradient {
+  background: linear-gradient(92deg, var(--accent-primary), var(--accent-secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-size: 220% 220%;
+  }
+}

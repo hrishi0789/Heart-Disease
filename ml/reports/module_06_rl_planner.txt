@@ -1,0 +1,32 @@
+=== MODULE 06: RL INTERVENTION PLANNER ===
+
+=== Q-LEARNING VS DQN ===
+Q-Learning mean_reward: -1.123233
+Q-Learning mean_risk_reduction: -0.006566
+Q-Learning mean_steps: 11.166667
+DQN mean_reward: -1.439547
+DQN mean_risk_reduction: 0.022119
+DQN mean_steps: 14.616667
+Convergence episodes (proxy): Q-learning converged after approximately 70% of episodes; DQN by timestep plateau around final third.
+
+=== SAMPLE INTERVENTION SEQUENCE (HIGH-RISK POLICY ROLLOUT) ===
+- step=1, action=reduce_smoking, risk=0.3940
+- step=2, action=reduce_chol, risk=0.3940
+- step=3, action=increase_exercise, risk=0.4051
+- step=4, action=reduce_chol, risk=0.4051
+- step=5, action=reduce_chol, risk=0.4051
+- step=6, action=increase_exercise, risk=0.4295
+- step=7, action=reduce_chol, risk=0.4295
+- step=8, action=reduce_chol, risk=0.4295
+- step=9, action=reduce_chol, risk=0.4295
+- step=10, action=reduce_smoking, risk=0.4584
+- step=11, action=increase_exercise, risk=0.4841
+- step=12, action=reduce_bp_med, risk=0.4860
+- step=13, action=reduce_bmi, risk=0.4860
+- step=14, action=reduce_bp_med, risk=0.4877
+- step=15, action=increase_exercise, risk=0.5138
+- step=16, action=reduce_chol, risk=0.5138
+- step=17, action=reduce_alcohol, risk=0.5138
+- step=18, action=reduce_bp_med, risk=0.5138
+- step=19, action=reduce_chol, risk=0.5138
+- step=20, action=reduce_chol, risk=0.5138

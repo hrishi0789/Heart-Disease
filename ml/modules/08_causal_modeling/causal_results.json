@@ -1,0 +1,124 @@
+{
+  "primary": {
+    "smoking_1_to_0": {
+      "ate": 0.012840454694432624,
+      "ci": [
+        -0.005587424914689887,
+        0.029012931228225625
+      ],
+      "estimand": "Estimand type: EstimandType.NONPARAMETRIC_ATE\n\n### Estimand : 1\nEstimand name: backdoor\nEstimand expression:\n    d                    \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|age])\nd[smoking]               \nEstimand assumption 1, Unconfoundedness: If U\u2192{smoking} and U\u2192cardio then P(cardio|smoking,age,U) = P(cardio|smoking,age)\n\n### Estimand : 2\nEstimand name: iv\nNo such variable(s) found!\n\n### Estimand : 3\nEstimand name: frontdoor\nNo such variable(s) found!\n\n### Estimand : 4\nEstimand name: general_adjustment\nEstimand expression:\n    d                    \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|age])\nd[smoking]               \nEstimand assumption 1, Unconfoundedness: If U\u2192{smoking} and U\u2192cardio then P(cardio|smoking,age,U) = P(cardio|smoking,age)\n",
+      "refuters": {
+        "random_common_cause": {
+          "refutation": "Refute: Add a random common cause\nEstimated effect:0.012840454694432624\nNew effect:0.012840198551017763\np value:0.9\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "placebo_treatment_refuter": {
+          "refutation": "Refute: Use a Placebo Treatment\nEstimated effect:0.012840454694432624\nNew effect:0.0035184696302165124\np value:0.7\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "data_subset_refuter": {
+          "refutation": "Refute: Use a subset of data\nEstimated effect:0.012840454694432624\nNew effect:0.013643564159097798\np value:0.76\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "add_unobserved_common_cause": {
+          "refutation": "Failed: invalid index to scalar variable.",
+          "p_value": NaN,
+          "passed": false
+        }
+      }
+    },
+    "physical_activity_0_to_1": {
+      "ate": -0.04262267156841065,
+      "ci": [
+        -0.05075969061648533,
+        -0.034213926507094095
+      ],
+      "estimand": "Estimand type: EstimandType.NONPARAMETRIC_ATE\n\n### Estimand : 1\nEstimand name: backdoor\nEstimand expression:\n         d                         \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|age])\nd[physical_activity]               \nEstimand assumption 1, Unconfoundedness: If U\u2192{physical_activity} and U\u2192cardio then P(cardio|physical_activity,age,U) = P(cardio|physical_activity,age)\n\n### Estimand : 2\nEstimand name: iv\nNo such variable(s) found!\n\n### Estimand : 3\nEstimand name: frontdoor\nNo such variable(s) found!\n\n### Estimand : 4\nEstimand name: general_adjustment\nEstimand expression:\n         d                         \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|age])\nd[physical_activity]               \nEstimand assumption 1, Unconfoundedness: If U\u2192{physical_activity} and U\u2192cardio then P(cardio|physical_activity,age,U) = P(cardio|physical_activity,age)\n",
+      "refuters": {
+        "random_common_cause": {
+          "refutation": "Refute: Add a random common cause\nEstimated effect:-0.04262267156841065\nNew effect:-0.042619266778060494\np value:0.76\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "placebo_treatment_refuter": {
+          "refutation": "Refute: Use a Placebo Treatment\nEstimated effect:-0.04262267156841065\nNew effect:0.0003603058101481893\np value:0.94\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "data_subset_refuter": {
+          "refutation": "Refute: Use a subset of data\nEstimated effect:-0.04262267156841065\nNew effect:-0.042810529939049886\np value:0.92\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "add_unobserved_common_cause": {
+          "refutation": "Failed: invalid index to scalar variable.",
+          "p_value": NaN,
+          "passed": false
+        }
+      }
+    },
+    "bmi_reduction_gt30_to_lt25": {
+      "ate": 0.0646984285748406,
+      "ci": [
+        0.04751554933165053,
+        0.09211911280202306
+      ],
+      "estimand": "Estimand type: EstimandType.NONPARAMETRIC_ATE\n\n### Estimand : 1\nEstimand name: backdoor\nEstimand expression:\n          d                                      \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|smoking,BMI,age])\nd[bmi_reduction_treat]                           \nEstimand assumption 1, Unconfoundedness: If U\u2192{bmi_reduction_treat} and U\u2192cardio then P(cardio|bmi_reduction_treat,smoking,BMI,age,U) = P(cardio|bmi_reduction_treat,smoking,BMI,age)\n\n### Estimand : 2\nEstimand name: iv\nNo such variable(s) found!\n\n### Estimand : 3\nEstimand name: frontdoor\nNo such variable(s) found!\n\n### Estimand : 4\nEstimand name: general_adjustment\nEstimand expression:\n          d                                      \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|BMI,smoking,age])\nd[bmi_reduction_treat]                           \nEstimand assumption 1, Unconfoundedness: If U\u2192{bmi_reduction_treat} and U\u2192cardio then P(cardio|bmi_reduction_treat,BMI,smoking,age,U) = P(cardio|bmi_reduction_treat,BMI,smoking,age)\n",
+      "refuters": {
+        "random_common_cause": {
+          "refutation": "Refute: Add a random common cause\nEstimated effect:0.0646984285748406\nNew effect:0.06469411971818471\np value:0.86\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "placebo_treatment_refuter": {
+          "refutation": "Refute: Use a Placebo Treatment\nEstimated effect:0.0646984285748406\nNew effect:8.21122223727322e-06\np value:0.9199999999999999\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "data_subset_refuter": {
+          "refutation": "Refute: Use a subset of data\nEstimated effect:0.0646984285748406\nNew effect:0.06322501797953323\np value:0.94\n",
+          "p_value": NaN,
+          "passed": false
+        },
+        "add_unobserved_common_cause": {
+          "refutation": "Failed: invalid index to scalar variable.",
+          "p_value": NaN,
+          "passed": false
+        }
+      }
+    }
+  },
+  "secondary_smoking": {
+    "ate": 0.039324078060563705,
+    "ci": [
+      0.037323361166132246,
+      0.04160128068215792
+    ],
+    "estimand": "Estimand type: EstimandType.NONPARAMETRIC_ATE\n\n### Estimand : 1\nEstimand name: backdoor\nEstimand expression:\n    d                    \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|age])\nd[smoking]               \nEstimand assumption 1, Unconfoundedness: If U\u2192{smoking} and U\u2192cardio then P(cardio|smoking,age,U) = P(cardio|smoking,age)\n\n### Estimand : 2\nEstimand name: iv\nNo such variable(s) found!\n\n### Estimand : 3\nEstimand name: frontdoor\nNo such variable(s) found!\n\n### Estimand : 4\nEstimand name: general_adjustment\nEstimand expression:\n    d                    \n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500(E[cardio|age])\nd[smoking]               \nEstimand assumption 1, Unconfoundedness: If U\u2192{smoking} and U\u2192cardio then P(cardio|smoking,age,U) = P(cardio|smoking,age)\n",
+    "refuters": {
+      "random_common_cause": {
+        "refutation": "Refute: Add a random common cause\nEstimated effect:0.039324078060563705\nNew effect:0.03932415341211909\np value:0.96\n",
+        "p_value": NaN,
+        "passed": false
+      },
+      "placebo_treatment_refuter": {
+        "refutation": "Refute: Use a Placebo Treatment\nEstimated effect:0.039324078060563705\nNew effect:-0.00012720075487319488\np value:0.88\n",
+        "p_value": NaN,
+        "passed": false
+      },
+      "data_subset_refuter": {
+        "refutation": "Refute: Use a subset of data\nEstimated effect:0.039324078060563705\nNew effect:0.03927015498299094\np value:0.94\n",
+        "p_value": NaN,
+        "passed": false
+      },
+      "add_unobserved_common_cause": {
+        "refutation": "Failed: invalid index to scalar variable.",
+        "p_value": NaN,
+        "passed": false
+      }
+    }
+  }
+}

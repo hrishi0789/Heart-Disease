@@ -1,0 +1,142 @@
+=== MODULE 01: RISK PREDICTION ENGINE ===
+
+=== HOLDOUT PERFORMANCE ===
+
+=== XGBoost ===
+accuracy: 0.760331
+precision: 0.758621
+recall: 0.745763
+f1: 0.752137
+roc_auc: 0.824221
+pr_auc: 0.809342
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.76      0.77      0.77        62
+           1       0.76      0.75      0.75        59
+
+    accuracy                           0.76       121
+   macro avg       0.76      0.76      0.76       121
+weighted avg       0.76      0.76      0.76       121
+
+
+=== CatBoost ===
+accuracy: 0.768595
+precision: 0.781818
+recall: 0.728814
+f1: 0.754386
+roc_auc: 0.847458
+pr_auc: 0.853259
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.76      0.81      0.78        62
+           1       0.78      0.73      0.75        59
+
+    accuracy                           0.77       121
+   macro avg       0.77      0.77      0.77       121
+weighted avg       0.77      0.77      0.77       121
+
+
+=== LightGBM ===
+accuracy: 0.809917
+precision: 0.846154
+recall: 0.745763
+f1: 0.792793
+roc_auc: 0.853198
+pr_auc: 0.847403
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.78      0.87      0.82        62
+           1       0.85      0.75      0.79        59
+
+    accuracy                           0.81       121
+   macro avg       0.81      0.81      0.81       121
+weighted avg       0.81      0.81      0.81       121
+
+
+=== Stacking ===
+accuracy: 0.776860
+precision: 0.785714
+recall: 0.745763
+f1: 0.765217
+roc_auc: 0.864133
+pr_auc: 0.863895
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.77      0.81      0.79        62
+           1       0.79      0.75      0.77        59
+
+    accuracy                           0.78       121
+   macro avg       0.78      0.78      0.78       121
+weighted avg       0.78      0.78      0.78       121
+
+
+=== CROSS-VALIDATION (5-FOLD) MEAN +- STD ===
+
+=== XGBoost ===
+accuracy: 0.802556 +- 0.040258
+precision: 0.789276 +- 0.024337
+recall: 0.807308 +- 0.084940
+f1: 0.796493 +- 0.048583
+roc_auc: 0.893599 +- 0.031036
+pr_auc: 0.887587 +- 0.041498
+
+=== CatBoost ===
+accuracy: 0.821241 +- 0.034272
+precision: 0.832584 +- 0.042009
+recall: 0.794357 +- 0.090530
+f1: 0.809420 +- 0.043651
+roc_auc: 0.900430 +- 0.033626
+pr_auc: 0.902188 +- 0.032133
+
+=== LightGBM ===
+accuracy: 0.788101 +- 0.047251
+precision: 0.788454 +- 0.062588
+recall: 0.777058 +- 0.087888
+f1: 0.779073 +- 0.051932
+roc_auc: 0.887770 +- 0.034029
+pr_auc: 0.886947 +- 0.029077
+
+=== Stacking ===
+accuracy: 0.819244 +- 0.044825
+precision: 0.819847 +- 0.052844
+recall: 0.807123 +- 0.087059
+f1: 0.810636 +- 0.051536
+roc_auc: 0.901144 +- 0.032463
+pr_auc: 0.899434 +- 0.037936
+
+=== CROSS-DATASET VALIDATION (cardio_train) ===
+Cross-dataset ROC-AUC: 0.461472
+
+=== FEATURE IMPORTANCES (TOP 10) ===
+
+xgboost:
+- slope: 0.247775
+- thal: 0.188006
+- cp: 0.142512
+- ca: 0.108580
+- thalach: 0.093360
+- restecg: 0.082427
+- oldpeak: 0.070523
+- chol: 0.066817
+- age: 0.000000
+- sex: 0.000000
+
+catboost:
+- thal: 40.299009
+- cp: 16.820840
+- slope: 9.157704
+- ca: 7.849656
+- restecg: 7.411671
+- oldpeak: 4.116381
+- thalach: 3.029002
+- age: 2.946194
+- trestbps: 2.588701
+- chol: 2.119807

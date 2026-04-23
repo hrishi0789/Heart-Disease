@@ -1,0 +1,33 @@
+=== MODULE 12: EARLY WARNING & ALERT SYSTEM ===
+
+=== THRESHOLD TABLE ===
+                 mean        std  lower_2sigma  upper_2sigma  lower_3sigma  upper_3sigma
+sysBP      132.354599  22.030701     88.293197    176.416001     66.262495    198.446703
+totChol    236.667689  44.323252    148.021185    325.314192    103.697933    369.637444
+BMI         25.799005   4.070295     17.658416     33.939594     13.588121     38.009888
+heartRate   75.878774  12.022519     51.833735     99.923812     39.811216    111.946331
+glucose     81.600943  22.857644     35.885656    127.316231     13.028012    150.173875
+
+=== DEMO ALERT LOG ===
+
+Step 1 | 2026-04-19T13:40:26.379902+00:00 | sysBP=134.40
+- No alerts
+
+Step 2 | 2026-05-19T13:40:26.379902+00:00 | sysBP=140.92
+- No alerts
+
+Step 3 | 2026-06-18T13:40:26.379902+00:00 | sysBP=146.73
+- No alerts
+
+Step 4 | 2026-07-18T13:40:26.379902+00:00 | sysBP=153.99
+- No alerts
+
+Step 5 | 2026-08-17T13:40:26.379902+00:00 | sysBP=159.62
+- feature=risk_score, value=0.830, z=0.000, threshold=clinical, severity=high, suggestion=Escalate to cardiology risk pathway due to persistent high predicted risk.
+
+=== ROLLING Z-SCORE (sysBP, window=3) ===
+0         NaN
+1    1.000000
+2    1.200733
+3    1.267440
+4    1.169679

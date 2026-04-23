@@ -1,0 +1,41 @@
+=== MODULE 01: OVERFITTING/UNDERFITTING DIAGNOSTICS ===
+
+=== CRITERIA ===
+Train metrics are computed via out-of-fold predictions (5-fold CV) to avoid optimistic in-sample bias.
+overfitting: train_f1 - test_f1 > 0.08 and train_f1 > 0.82
+underfitting: train_f1 < 0.72 and test_f1 < 0.72
+well-fitted: otherwise
+
+=== MODEL METRICS + FIT DIAGNOSIS ===
+
+--- xgboost ---
+Train Metrics
+accuracy=0.8025, precision=0.7899, recall=0.8069, f1=0.7983, roc_auc=0.8883, pr_auc=0.8809
+Test Metrics
+accuracy=0.7603, precision=0.7586, recall=0.7458, f1=0.7521, roc_auc=0.8242, pr_auc=0.8093
+gap_f1=0.0462, gap_auc=0.0641
+diagnosis=well-fitted
+
+--- catboost ---
+Train Metrics
+accuracy=0.8212, precision=0.8296, recall=0.7940, f1=0.8114, roc_auc=0.8967, pr_auc=0.8909
+Test Metrics
+accuracy=0.7686, precision=0.7818, recall=0.7288, f1=0.7544, roc_auc=0.8475, pr_auc=0.8533
+gap_f1=0.0570, gap_auc=0.0492
+diagnosis=well-fitted
+
+--- lightgbm ---
+Train Metrics
+accuracy=0.7879, precision=0.7835, recall=0.7768, f1=0.7802, roc_auc=0.8850, pr_auc=0.8806
+Test Metrics
+accuracy=0.8099, precision=0.8462, recall=0.7458, f1=0.7928, roc_auc=0.8532, pr_auc=0.8474
+gap_f1=-0.0126, gap_auc=0.0318
+diagnosis=well-fitted
+
+--- stacking ---
+Train Metrics
+accuracy=0.8191, precision=0.8174, recall=0.8069, f1=0.8121, roc_auc=0.8947, pr_auc=0.8850
+Test Metrics
+accuracy=0.7769, precision=0.7857, recall=0.7458, f1=0.7652, roc_auc=0.8641, pr_auc=0.8639
+gap_f1=0.0469, gap_auc=0.0306
+diagnosis=well-fitted

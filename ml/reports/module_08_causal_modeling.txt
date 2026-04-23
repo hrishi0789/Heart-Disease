@@ -1,0 +1,43 @@
+=== MODULE 08: CAUSAL MODELING ===
+
+=== ATE ESTIMATES (PRIMARY: cardio_train) ===
+
+Intervention: smoking_1_to_0
+ATE: 0.012840
+CI: (np.float64(-0.005587424914689887), np.float64(0.029012931228225625))
+
+Intervention: physical_activity_0_to_1
+ATE: -0.042623
+CI: (np.float64(-0.05075969061648533), np.float64(-0.034213926507094095))
+
+Intervention: bmi_reduction_gt30_to_lt25
+ATE: 0.064698
+CI: (np.float64(0.04751554933165053), np.float64(0.09211911280202306))
+
+=== SECONDARY DATASET (heart_2020_cleaned) ===
+Smoking ATE: 0.039324
+CI: (np.float64(0.037323361166132246), np.float64(0.04160128068215792))
+
+=== REFUTATION TESTS ===
+
+Intervention: smoking_1_to_0
+- random_common_cause: p_value=nan, pass=False
+- placebo_treatment_refuter: p_value=nan, pass=False
+- data_subset_refuter: p_value=nan, pass=False
+- add_unobserved_common_cause: p_value=nan, pass=False
+
+Intervention: physical_activity_0_to_1
+- random_common_cause: p_value=nan, pass=False
+- placebo_treatment_refuter: p_value=nan, pass=False
+- data_subset_refuter: p_value=nan, pass=False
+- add_unobserved_common_cause: p_value=nan, pass=False
+
+Intervention: bmi_reduction_gt30_to_lt25
+- random_common_cause: p_value=nan, pass=False
+- placebo_treatment_refuter: p_value=nan, pass=False
+- data_subset_refuter: p_value=nan, pass=False
+- add_unobserved_common_cause: p_value=nan, pass=False
+
+=== INTERPRETATION ===
+Negative ATE implies the intervention decreases cardiovascular risk probability. Positive ATE implies risk increase under treatment coding.
+Refuter p-values above 0.05 are treated as robustness support; low p-values indicate sensitivity to assumptions.

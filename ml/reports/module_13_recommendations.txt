@@ -1,0 +1,59 @@
+=== MODULE 13: PERSONALIZED RECOMMENDATION ENGINE ===
+
+=== RULE TABLE (15 RULES) ===
+- chol_high: impact=0.140, recommendation=Consult dietitian for cholesterol management
+- bp_high: impact=0.130, recommendation=Seek blood pressure evaluation
+- bmi_obese: impact=0.120, recommendation=Target 5-10% weight reduction over next 6 months
+- fbs_high: impact=0.100, recommendation=Monitor fasting blood sugar and HbA1c
+- sedentary: impact=0.110, recommendation=Increase moderate exercise to 150 minutes/week
+- smoking: impact=0.150, recommendation=Enroll in smoking cessation program
+- alcohol: impact=0.070, recommendation=Reduce alcohol intake to guideline limits
+- poor_sleep: impact=0.060, recommendation=Improve sleep duration to 7-8 hours/night
+- mental_stress: impact=0.050, recommendation=Start stress management and counseling support
+- physical_health: impact=0.050, recommendation=Schedule comprehensive physical rehabilitation review
+- low_thalach: impact=0.080, recommendation=Add supervised cardio fitness sessions
+- exang: impact=0.090, recommendation=Request exercise stress test follow-up
+- oldpeak: impact=0.080, recommendation=Review ischemia indicators with cardiologist
+- age_high: impact=0.040, recommendation=Increase cardiovascular screening frequency
+- male_highrisk: impact=0.030, recommendation=Maintain annual lipid and BP risk panel
+
+=== DEMO OUTPUT FOR 3 SAMPLE PATIENTS ===
+
+Patient 1
+- [rules] impact=0.150 -> Enroll in smoking cessation program
+- [rules] impact=0.140 -> Consult dietitian for cholesterol management
+- [rules] impact=0.130 -> Seek blood pressure evaluation
+- [rules] impact=0.120 -> Target 5-10% weight reduction over next 6 months
+- [neighbors] impact=0.120 -> Match healthy peers by reducing smoking behavior
+- [rules] impact=0.110 -> Increase moderate exercise to 150 minutes/week
+- [neighbors] impact=0.110 -> Increase weekly physical activity to healthy-neighbor levels
+- [rules] impact=0.100 -> Monitor fasting blood sugar and HbA1c
+- [rules] impact=0.090 -> Request exercise stress test follow-up
+- [rules] impact=0.080 -> Add supervised cardio fitness sessions
+- [rules] impact=0.080 -> Review ischemia indicators with cardiologist
+- [rules] impact=0.070 -> Reduce alcohol intake to guideline limits
+- [neighbors] impact=0.070 -> Align alcohol use with healthy-neighbor profile
+- [rules] impact=0.060 -> Improve sleep duration to 7-8 hours/night
+- [rules] impact=0.050 -> Start stress management and counseling support
+- [rules] impact=0.050 -> Schedule comprehensive physical rehabilitation review
+- [neighbors] impact=0.050 -> Increase sleep duration toward healthy-neighbor average
+- [rules] impact=0.040 -> Increase cardiovascular screening frequency
+- [rules] impact=0.030 -> Maintain annual lipid and BP risk panel
+
+Patient 2
+
+Patient 3
+- [rules] impact=0.150 -> Enroll in smoking cessation program
+- [rules] impact=0.140 -> Consult dietitian for cholesterol management
+- [rules] impact=0.130 -> Seek blood pressure evaluation
+- [rules] impact=0.120 -> Target 5-10% weight reduction over next 6 months
+- [rules] impact=0.110 -> Increase moderate exercise to 150 minutes/week
+- [neighbors] impact=0.110 -> Increase weekly physical activity to healthy-neighbor levels
+- [rules] impact=0.100 -> Monitor fasting blood sugar and HbA1c
+- [rules] impact=0.090 -> Request exercise stress test follow-up
+- [rules] impact=0.080 -> Add supervised cardio fitness sessions
+- [rules] impact=0.080 -> Review ischemia indicators with cardiologist
+- [rules] impact=0.050 -> Schedule comprehensive physical rehabilitation review
+- [neighbors] impact=0.050 -> Increase sleep duration toward healthy-neighbor average
+- [rules] impact=0.040 -> Increase cardiovascular screening frequency
+- [rules] impact=0.030 -> Maintain annual lipid and BP risk panel

@@ -1,0 +1,23 @@
+{
+  "best_xgb_params": {
+    "n_estimators": 287,
+    "max_depth": 2,
+    "learning_rate": 0.05757731169149725,
+    "subsample": 0.9101701843240331,
+    "colsample_bytree": 0.8199561919789145,
+    "reg_alpha": 0.1549309138398321,
+    "reg_lambda": 18.90845381044942,
+    "min_child_weight": 7,
+    "gamma": 2.575448100063288
+  },
+  "best_cat_params": {
+    "iterations": 425,
+    "depth": 6,
+    "learning_rate": 0.03484203304653736,
+    "l2_leaf_reg": 18.011875206426282,
+    "random_strength": 2.131298107284696,
+    "bagging_temperature": 0.9419198938409002
+  },
+  "runtime_sec": 305.6773679256439,
+  "used_gpu": false
+}

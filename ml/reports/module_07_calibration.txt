@@ -1,0 +1,33 @@
+=== MODULE 07: RISK CALIBRATION ===
+
+=== METRICS TABLE (ECE, MCE, BRIER, AUC) ===
+
+Model: xgb
+before: ECE=0.108163, MCE=0.309576, Brier=0.181356, AUC=0.793762
+platt: ECE=0.074927, MCE=0.104101, Brier=0.230922, AUC=0.657882
+isotonic: ECE=0.063818, MCE=0.095574, Brier=0.229510, AUC=0.657882
+
+Model: catboost
+before: ECE=0.092215, MCE=0.256768, Brier=0.164009, AUC=0.845261
+platt: ECE=0.151058, MCE=0.273322, Brier=0.193490, AUC=0.789652
+isotonic: ECE=0.110287, MCE=0.245070, Brier=0.196827, AUC=0.798114
+
+Model: lgbm
+before: ECE=0.098322, MCE=0.195676, Brier=0.161413, AUC=0.847195
+platt: ECE=0.005527, MCE=0.005527, Brier=0.249759, AUC=0.500000
+isotonic: ECE=0.005372, MCE=0.005372, Brier=0.249757, AUC=0.500000
+
+Model: stacking
+before: ECE=0.136541, MCE=0.461812, Brier=0.148125, AUC=0.870890
+platt: ECE=0.151060, MCE=0.273295, Brier=0.193488, AUC=0.789652
+isotonic: ECE=0.110254, MCE=0.244728, Brier=0.196810, AUC=0.798114
+
+=== EXTERNAL CALIBRATION TEST (cardio_train AUC) ===
+xgb: before=1.000000, platt=0.500000, isotonic=0.500000
+catboost: before=0.510623, platt=0.581668, isotonic=0.569912
+lgbm: before=0.343966, platt=0.500000, isotonic=0.500000
+stacking: before=0.461472, platt=0.581671, isotonic=0.569911
+
+=== RECOMMENDED CALIBRATION METHOD ===
+Recommended method: before
+Justification: selected based on lowest average ECE+Brier across models and stable external AUC.

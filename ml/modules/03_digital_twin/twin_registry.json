@@ -1,0 +1,1118 @@
+{
+  "ed3194e6-3317-40f7-9d2a-6f2076a45ea4": {
+    "patient_id": "ed3194e6-3317-40f7-9d2a-6f2076a45ea4",
+    "age": 38.0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 124.47812228486796,
+    "chol": 186.77757673966275,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 172.0,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "height_cm": 162.0,
+    "weight_kg": 58.0,
+    "bmi": 22.08601929880414,
+    "smoking": 0,
+    "alcohol_intake": 0,
+    "physical_activity": 1,
+    "created_at": "2026-04-19T12:22:07.722511Z",
+    "updated_at": "2026-04-19T12:22:09.164605Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T12:22:09.138787Z",
+        "risk_score": 0.9195729857856535,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T12:22:09.154116Z",
+        "risk_score": 0.9191667570888776,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T12:22:09.164605Z",
+        "risk_score": 0.9187437384630844,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      }
+    ]
+  },
+  "fd37053a-3ff2-41e1-b6ff-6decfbd9fd63": {
+    "patient_id": "fd37053a-3ff2-41e1-b6ff-6decfbd9fd63",
+    "age": 55.0,
+    "sex": 1,
+    "cp": 1,
+    "trestbps": 140.40002261463985,
+    "chol": 226.7471192398789,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 145.0,
+    "exang": 1,
+    "oldpeak": 1.5,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "height_cm": 175.0,
+    "weight_kg": 86.0,
+    "bmi": 27.630899936627998,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T12:22:07.722511Z",
+    "updated_at": "2026-04-19T12:22:09.199269Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T12:22:09.179229Z",
+        "risk_score": 0.272737396021259,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T12:22:09.189613Z",
+        "risk_score": 0.2791548753866695,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T12:22:09.199269Z",
+        "risk_score": 0.2888636546216195,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      }
+    ]
+  },
+  "e6343287-c98d-4e38-85a2-ec70059ec43b": {
+    "patient_id": "e6343287-c98d-4e38-85a2-ec70059ec43b",
+    "age": 67.0,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 158.97927041904072,
+    "chol": 292.44766191878125,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 120.0,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 0,
+    "ca": 2,
+    "thal": 3,
+    "height_cm": 170.0,
+    "weight_kg": 95.0,
+    "bmi": 32.62247675132145,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T12:22:07.722511Z",
+    "updated_at": "2026-04-19T12:22:09.232442Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T12:22:09.212030Z",
+        "risk_score": 0.12602742172510556,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T12:22:09.222752Z",
+        "risk_score": 0.12602742172510556,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T12:22:09.232442Z",
+        "risk_score": 0.12559559828115344,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      }
+    ]
+  },
+  "68cedf88-d07d-41a6-a6f1-1062285693b2": {
+    "patient_id": "68cedf88-d07d-41a6-a6f1-1062285693b2",
+    "age": 38.0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 124.47812228486796,
+    "chol": 186.77757673966275,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 172.0,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "height_cm": 162.0,
+    "weight_kg": 58.0,
+    "bmi": 22.08601929880414,
+    "smoking": 0,
+    "alcohol_intake": 0,
+    "physical_activity": 1,
+    "created_at": "2026-04-19T13:09:34.464500Z",
+    "updated_at": "2026-04-19T13:09:36.041220Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T13:09:36.023156Z",
+        "risk_score": 0.9159724016691712,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:09:36.031169Z",
+        "risk_score": 0.9159646455718661,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:09:36.041220Z",
+        "risk_score": 0.9151832154778832,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      }
+    ]
+  },
+  "345c8c85-c786-4f77-b3ab-87d59e329ad7": {
+    "patient_id": "345c8c85-c786-4f77-b3ab-87d59e329ad7",
+    "age": 55.0,
+    "sex": 1,
+    "cp": 1,
+    "trestbps": 140.40002261463985,
+    "chol": 226.7471192398789,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 145.0,
+    "exang": 1,
+    "oldpeak": 1.5,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "height_cm": 175.0,
+    "weight_kg": 86.0,
+    "bmi": 27.630899936627998,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T13:09:34.464500Z",
+    "updated_at": "2026-04-19T13:09:36.078384Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T13:09:36.054299Z",
+        "risk_score": 0.2880996511947967,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:09:36.066362Z",
+        "risk_score": 0.2942004725297702,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:09:36.078384Z",
+        "risk_score": 0.3067229393536321,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      }
+    ]
+  },
+  "56cd92a2-d52e-4f3c-b63b-99a134318770": {
+    "patient_id": "56cd92a2-d52e-4f3c-b63b-99a134318770",
+    "age": 67.0,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 158.97927041904072,
+    "chol": 292.44766191878125,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 120.0,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 0,
+    "ca": 2,
+    "thal": 3,
+    "height_cm": 170.0,
+    "weight_kg": 95.0,
+    "bmi": 32.62247675132145,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T13:09:34.464500Z",
+    "updated_at": "2026-04-19T13:09:36.114323Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T13:09:36.093596Z",
+        "risk_score": 0.11298952018469201,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:09:36.104264Z",
+        "risk_score": 0.11298952018469201,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:09:36.114323Z",
+        "risk_score": 0.11238784486861662,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      }
+    ]
+  },
+  "25e631c5-b985-4afa-83d9-e0c71cdbc8d6": {
+    "patient_id": "25e631c5-b985-4afa-83d9-e0c71cdbc8d6",
+    "age": 38.0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 124.47812228486796,
+    "chol": 186.77757673966275,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 172.0,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "height_cm": 162.0,
+    "weight_kg": 58.0,
+    "bmi": 22.08601929880414,
+    "smoking": 0,
+    "alcohol_intake": 0,
+    "physical_activity": 1,
+    "created_at": "2026-04-19T13:11:37.473352Z",
+    "updated_at": "2026-04-19T13:11:39.058493Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T13:11:39.033405Z",
+        "risk_score": 0.9206796693444496,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:11:39.043434Z",
+        "risk_score": 0.9206307428295187,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:11:39.058493Z",
+        "risk_score": 0.92065797502419,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "trestbps",
+          "age",
+          "slope"
+        ]
+      }
+    ]
+  },
+  "70f1a47c-0db8-4ee4-b273-083b5f0af9c1": {
+    "patient_id": "70f1a47c-0db8-4ee4-b273-083b5f0af9c1",
+    "age": 55.0,
+    "sex": 1,
+    "cp": 1,
+    "trestbps": 140.40002261463985,
+    "chol": 226.7471192398789,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 145.0,
+    "exang": 1,
+    "oldpeak": 1.5,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "height_cm": 175.0,
+    "weight_kg": 86.0,
+    "bmi": 27.630899936627998,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T13:11:37.473352Z",
+    "updated_at": "2026-04-19T13:11:39.101605Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T13:11:39.073520Z",
+        "risk_score": 0.24830229831330836,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:11:39.088578Z",
+        "risk_score": 0.24276178248997696,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:11:39.101605Z",
+        "risk_score": 0.25348659633276277,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "trestbps",
+          "age",
+          "thal"
+        ]
+      }
+    ]
+  },
+  "669914c7-af3e-4888-9271-83a98d09f0a4": {
+    "patient_id": "669914c7-af3e-4888-9271-83a98d09f0a4",
+    "age": 67.0,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 158.97927041904072,
+    "chol": 292.44766191878125,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 120.0,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 0,
+    "ca": 2,
+    "thal": 3,
+    "height_cm": 170.0,
+    "weight_kg": 95.0,
+    "bmi": 32.62247675132145,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T13:11:37.473352Z",
+    "updated_at": "2026-04-19T13:11:39.144235Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T13:11:39.116668Z",
+        "risk_score": 0.11059274709671306,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "trestbps",
+          "thalach",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:11:39.132711Z",
+        "risk_score": 0.11059274709671306,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "trestbps",
+          "thalach",
+          "age",
+          "thal"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T13:11:39.144235Z",
+        "risk_score": 0.10948160577827734,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "trestbps",
+          "thalach",
+          "age",
+          "thal"
+        ]
+      }
+    ]
+  },
+  "1ca83fa0-a04e-4659-a9fb-7f666db1a3f1": {
+    "patient_id": "1ca83fa0-a04e-4659-a9fb-7f666db1a3f1",
+    "age": 38.0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 124.47812228486796,
+    "chol": 186.77757673966275,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 172.0,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "height_cm": 162.0,
+    "weight_kg": 58.0,
+    "bmi": 22.08601929880414,
+    "smoking": 0,
+    "alcohol_intake": 0,
+    "physical_activity": 1,
+    "created_at": "2026-04-19T14:36:46.534166Z",
+    "updated_at": "2026-04-19T14:36:48.201297Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:36:48.179020Z",
+        "risk_score": 0.8881735543861207,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:36:48.188781Z",
+        "risk_score": 0.8864120308786434,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:36:48.201297Z",
+        "risk_score": 0.8861122327046401,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      }
+    ]
+  },
+  "ef057607-d203-4ec4-b9c5-e0e2b967a8a4": {
+    "patient_id": "ef057607-d203-4ec4-b9c5-e0e2b967a8a4",
+    "age": 55.0,
+    "sex": 1,
+    "cp": 1,
+    "trestbps": 140.40002261463985,
+    "chol": 226.7471192398789,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 145.0,
+    "exang": 1,
+    "oldpeak": 1.5,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "height_cm": 175.0,
+    "weight_kg": 86.0,
+    "bmi": 27.630899936627998,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T14:36:46.534166Z",
+    "updated_at": "2026-04-19T14:36:48.246917Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:36:48.220008Z",
+        "risk_score": 0.347051527310177,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:36:48.233736Z",
+        "risk_score": 0.3365383053585642,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:36:48.246917Z",
+        "risk_score": 0.3525214218828271,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      }
+    ]
+  },
+  "02e9e05d-7e2c-4ab4-ad3e-b94d90dd7724": {
+    "patient_id": "02e9e05d-7e2c-4ab4-ad3e-b94d90dd7724",
+    "age": 67.0,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 158.97927041904072,
+    "chol": 292.44766191878125,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 120.0,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 0,
+    "ca": 2,
+    "thal": 3,
+    "height_cm": 170.0,
+    "weight_kg": 95.0,
+    "bmi": 32.62247675132145,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T14:36:46.534166Z",
+    "updated_at": "2026-04-19T14:36:48.294057Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:36:48.262768Z",
+        "risk_score": 0.1360029919012497,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:36:48.276104Z",
+        "risk_score": 0.1360029919012497,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:36:48.294057Z",
+        "risk_score": 0.13484268182320938,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      }
+    ]
+  },
+  "b3e99575-aa0b-40b8-80d4-136484d713a9": {
+    "patient_id": "b3e99575-aa0b-40b8-80d4-136484d713a9",
+    "age": 38.0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 124.47812228486796,
+    "chol": 186.77757673966275,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 172.0,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "height_cm": 162.0,
+    "weight_kg": 58.0,
+    "bmi": 22.08601929880414,
+    "smoking": 0,
+    "alcohol_intake": 0,
+    "physical_activity": 1,
+    "created_at": "2026-04-19T14:37:57.695853Z",
+    "updated_at": "2026-04-19T14:37:59.484160Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:37:59.452567Z",
+        "risk_score": 0.8881735543861207,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:37:59.467604Z",
+        "risk_score": 0.8864120308786434,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:37:59.484160Z",
+        "risk_score": 0.8861122327046401,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      }
+    ]
+  },
+  "7f926170-baa8-404c-90e5-00f94fa31ef6": {
+    "patient_id": "7f926170-baa8-404c-90e5-00f94fa31ef6",
+    "age": 55.0,
+    "sex": 1,
+    "cp": 1,
+    "trestbps": 140.40002261463985,
+    "chol": 226.7471192398789,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 145.0,
+    "exang": 1,
+    "oldpeak": 1.5,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "height_cm": 175.0,
+    "weight_kg": 86.0,
+    "bmi": 27.630899936627998,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T14:37:57.695853Z",
+    "updated_at": "2026-04-19T14:37:59.552254Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:37:59.502312Z",
+        "risk_score": 0.347051527310177,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:37:59.535299Z",
+        "risk_score": 0.3365383053585642,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:37:59.552254Z",
+        "risk_score": 0.3525214218828271,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      }
+    ]
+  },
+  "7b4eb2e6-5e4a-4caf-9b34-9d738d49fbb8": {
+    "patient_id": "7b4eb2e6-5e4a-4caf-9b34-9d738d49fbb8",
+    "age": 67.0,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 158.97927041904072,
+    "chol": 292.44766191878125,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 120.0,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 0,
+    "ca": 2,
+    "thal": 3,
+    "height_cm": 170.0,
+    "weight_kg": 95.0,
+    "bmi": 32.62247675132145,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T14:37:57.695853Z",
+    "updated_at": "2026-04-19T14:37:59.605665Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:37:59.574609Z",
+        "risk_score": 0.1360029919012497,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:37:59.589703Z",
+        "risk_score": 0.1360029919012497,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:37:59.605665Z",
+        "risk_score": 0.13484268182320938,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      }
+    ]
+  },
+  "f27b8a4c-6b32-460b-84a4-66326e954cbe": {
+    "patient_id": "f27b8a4c-6b32-460b-84a4-66326e954cbe",
+    "age": 38.0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 124.47812228486796,
+    "chol": 186.77757673966275,
+    "fbs": 0,
+    "restecg": 1,
+    "thalach": 172.0,
+    "exang": 0,
+    "oldpeak": 0.3,
+    "slope": 2,
+    "ca": 0,
+    "thal": 1,
+    "height_cm": 162.0,
+    "weight_kg": 58.0,
+    "bmi": 22.08601929880414,
+    "smoking": 0,
+    "alcohol_intake": 0,
+    "physical_activity": 1,
+    "created_at": "2026-04-19T14:40:22.297033Z",
+    "updated_at": "2026-04-19T14:40:24.220025Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:40:24.166341Z",
+        "risk_score": 0.8881735543861207,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:40:24.181892Z",
+        "risk_score": 0.8864120308786434,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:40:24.220025Z",
+        "risk_score": 0.8861122327046401,
+        "risk_label": "high",
+        "top_shap_features": [
+          "thalach",
+          "chol",
+          "slope",
+          "thal",
+          "restecg"
+        ]
+      }
+    ]
+  },
+  "4b5d352c-e909-4125-87bb-542d08d375ae": {
+    "patient_id": "4b5d352c-e909-4125-87bb-542d08d375ae",
+    "age": 55.0,
+    "sex": 1,
+    "cp": 1,
+    "trestbps": 140.40002261463985,
+    "chol": 226.7471192398789,
+    "fbs": 1,
+    "restecg": 1,
+    "thalach": 145.0,
+    "exang": 1,
+    "oldpeak": 1.5,
+    "slope": 1,
+    "ca": 1,
+    "thal": 2,
+    "height_cm": 175.0,
+    "weight_kg": 86.0,
+    "bmi": 27.630899936627998,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T14:40:22.297033Z",
+    "updated_at": "2026-04-19T14:40:24.295869Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:40:24.251134Z",
+        "risk_score": 0.347051527310177,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:40:24.273227Z",
+        "risk_score": 0.3365383053585642,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:40:24.295869Z",
+        "risk_score": 0.3525214218828271,
+        "risk_label": "medium",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "slope",
+          "cp"
+        ]
+      }
+    ]
+  },
+  "b69f2442-0852-4333-8fea-06d93e6b45a3": {
+    "patient_id": "b69f2442-0852-4333-8fea-06d93e6b45a3",
+    "age": 67.0,
+    "sex": 1,
+    "cp": 2,
+    "trestbps": 158.97927041904072,
+    "chol": 292.44766191878125,
+    "fbs": 1,
+    "restecg": 0,
+    "thalach": 120.0,
+    "exang": 1,
+    "oldpeak": 2.6,
+    "slope": 0,
+    "ca": 2,
+    "thal": 3,
+    "height_cm": 170.0,
+    "weight_kg": 95.0,
+    "bmi": 32.62247675132145,
+    "smoking": 1,
+    "alcohol_intake": 1,
+    "physical_activity": 0,
+    "created_at": "2026-04-19T14:40:22.297033Z",
+    "updated_at": "2026-04-19T14:40:24.438932Z",
+    "risk_history": [
+      {
+        "timestamp": "2026-04-19T14:40:24.322948Z",
+        "risk_score": 0.1360029919012497,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:40:24.375224Z",
+        "risk_score": 0.1360029919012497,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      },
+      {
+        "timestamp": "2026-04-19T14:40:24.438932Z",
+        "risk_score": 0.13484268182320938,
+        "risk_label": "low",
+        "top_shap_features": [
+          "chol",
+          "thalach",
+          "thal",
+          "cp",
+          "ca"
+        ]
+      }
+    ]
+  }
+}

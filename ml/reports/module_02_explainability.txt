@@ -1,0 +1,90 @@
+=== MODULE 02: EXPLAINABILITY ===
+
+=== TOP 10 GLOBAL FEATURES BY MEAN |SHAP| ===
+- thal: 0.844007
+- slope: 0.444563
+- cp: 0.432441
+- restecg: 0.262782
+- ca: 0.100866
+- oldpeak: 0.046658
+- chol: 0.037262
+- thalach: 0.024172
+- exang: 0.000000
+- fbs: 0.000000
+
+=== PER-PATIENT SUMMARIES ===
+
+LOW RISK PATIENT
+Predicted risk: 0.097854
+Top SHAP features:
+- thal: -1.010061
+- slope: -0.492286
+- restecg: -0.272334
+- cp: -0.144208
+- oldpeak: 0.042615
+- chol: 0.026412
+- thalach: 0.007600
+- ca: 0.000883
+- age: 0.000000
+- sex: 0.000000
+Top LIME features:
+- 2.00 < thal <= 3.00: -0.328746
+- slope <= 1.00: -0.161623
+- restecg <= 0.00: -0.121286
+- oldpeak <= 0.00: 0.028065
+- chol > 277.00: 0.025535
+- ca <= 0.00: 0.015378
+- 55.00 < age <= 61.00: -0.013002
+- sex <= 0.00: -0.012720
+- thalach > 166.00: 0.012159
+- 0.00 < cp <= 2.00: -0.010439
+
+MEDIUM RISK PATIENT
+Predicted risk: 0.382156
+Top SHAP features:
+- thal: -0.815935
+- cp: 0.703151
+- slope: 0.437449
+- restecg: -0.283004
+- chol: 0.041153
+- thalach: -0.017600
+- oldpeak: -0.014686
+- ca: 0.000883
+- age: 0.000000
+- sex: 0.000000
+Top LIME features:
+- 2.00 < thal <= 3.00: -0.325458
+- 2.00 < cp <= 3.00: 0.211846
+- 1.00 < slope <= 2.00: 0.155993
+- restecg <= 0.00: -0.122137
+- sex <= 0.00: -0.031590
+- oldpeak <= 0.00: 0.026667
+- ca <= 0.00: 0.023674
+- trestbps > 140.00: 0.019715
+- 132.00 < thalach <= 152.00: -0.015039
+- 55.00 < age <= 61.00: -0.013271
+
+HIGH RISK PATIENT
+Predicted risk: 0.884131
+Top SHAP features:
+- cp: 0.795618
+- thal: 0.524303
+- slope: 0.437449
+- restecg: -0.283004
+- chol: 0.041153
+- ca: -0.040601
+- thalach: -0.017600
+- oldpeak: -0.004100
+- age: 0.000000
+- sex: 0.000000
+Top LIME features:
+- 2.00 < cp <= 3.00: 0.218788
+- 1.00 < slope <= 2.00: 0.146380
+- restecg <= 0.00: -0.132060
+- thal > 3.00: 0.037646
+- 0.00 < sex <= 1.00: 0.035332
+- ca > 1.00: -0.025422
+- 0.80 < oldpeak <= 1.80: -0.015841
+- 244.00 < chol <= 277.00: -0.013163
+- age > 61.00: -0.010852
+- thalach <= 132.00: -0.009376
